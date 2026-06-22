@@ -104,7 +104,7 @@ const ContactSection = () => {
 
             <div className="space-y-4 md:space-y-5">
               {[
-                { icon: Phone, label: "Phone", value: "+27 82 570 8786" },
+                { icon: Phone, label: "Phone", value: "+27 72 144 3327" },
                 {
                   icon: Mail,
                   label: "Email",

@@ -12,12 +12,7 @@ const SolutionSection = () => {
   const [canScrollRight, setCanScrollRight] = useState(false);
 
   const solutions = [
-    {
-      title: "Contact Messaging",
-      tagline: "Send customised bulk messages easily.",
-      image: "/solutions-images/messaging.png",
-      dark: false,
-    },
+
     {
       title: "Logistics",
       tagline: "Real-time tracking and route optimization.",
