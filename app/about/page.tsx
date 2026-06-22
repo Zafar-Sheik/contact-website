@@ -90,13 +90,6 @@ const AboutPage = () => {
       avatar: "👨‍💼",
     },
     {
-      name: "Nico",
-      role: "Software Engineer",
-      expertise: "Backend Developer & Architect",
-      experience: "20+ years in digital solutions",
-      avatar: "👨‍💻",
-    },
-    {
       name: "Aadil",
       role: "Specialist Technician",
       expertise: "IT Infrastructure",
@@ -105,7 +98,7 @@ const AboutPage = () => {
     },
     {
       name: "Zafar",
-      role: "Frontend Developer",
+      role: "Software Developer",
       expertise: "Web Development & UX",
       experience: "5+ years in UI/UX Design",
       avatar: "👨‍🎨",

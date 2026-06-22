@@ -19,7 +19,6 @@ const Navbar = () => {
 
   const navItems = [
     { name: "Home", href: "/" },
-    { name: "Contact Messaging", href: "/contact-messaging" },
     { name: "Solutions", href: "/solutions" },
     { name: "About", href: "/about" },
     { name: "Contact", href: "/#contact" },

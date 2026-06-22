@@ -10,19 +10,7 @@ import SolutionCard from "./components/SolutionCard";
 // ###########################################
 
 const solutions = {
-  "Contact Messaging": {
-    id: "contact-messaging",
-    title: "Contact",
-    bottomTitle: "Messaging",
-    subtitle: "Enhance Your Customer",
-    catchLine: "Engagement",
-    description:
-      "Reach your customers instantly and efficiently with our bulk messaging platform for Whatsapp. Send personalized campaigns and automate your outreach.",
-    extraContent:
-      "With powerful targeting options and analytics, you can monitor engagement rates and optimize your communication strategy in real-time.",
-    colour: "text-emerald-600",
-    image: "/solutions-images/messaging.png",
-  },
+  
   "Logistics Management": {
     id: "logistics-management",
     title: "Logistics",
@@ -150,7 +138,7 @@ export type SolutionKey = keyof typeof solutions;
 // ###########################################
 
 const Page = () => {
-  const [selected, setSelected] = useState<SolutionKey>("Contact Messaging");
+  const [selected, setSelected] = useState<SolutionKey>("Logistics Management");
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const current = solutions[selected];
 
